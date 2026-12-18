@@ -3,230 +3,195 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
 <title>Desafío PISA 2028 · versión preliminar</title>
-<meta name="description" content="Desafío PISA 2028: propuesta preliminar de práctica semanal para que estudiantes de tercer y cuarto año de Lima afiancen lo que el currículo pide. Versión preliminar.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<meta name="description" content="Desafío PISA 2028: propuesta preliminar de práctica semanal para que estudiantes de tercer y cuarto año de Lima afiancen lo que el currículo pide.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Inter:wght@400..700&display=swap">
 <style>
-:root{--bg:#f4f4f7;--card:#fff;--fg:#16161c;--muted:#5d5d6b;--line:#dcdce4;--accent:#1D5C8F;--gold:#a87613;--ink:#022C3A;--ink-fg:#f4f4f7;--sol:#FBAE00;--ok:#1e8a4c;--bad:#c2410c;color-scheme:light}
+:root{--ink:#111827;--navy:#0B1F3A;--az:#1D4ED8;--oro:#B8842B;--body:#374151;--mute:#6B7280;--line:#E5E7EB;--tinte:#F4F6F9;--cel:#C9D8F6;
+ --serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:'Atkinson Hyperlegible',system-ui,sans-serif;font-size:17px;line-height:1.55}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
-a{color:var(--accent);text-underline-offset:3px}
-.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
-h1{font-size:clamp(36px,5.6vw,72px);line-height:1.02;margin:14px 0 18px}
-h2{font-size:clamp(28px,3.4vw,44px);line-height:1.06;margin:8px 0 14px}
-h3{font-size:19px;margin:0 0 6px}p{margin:0 0 12px}
-.hero{background:var(--ink);color:var(--ink-fg);padding:26px 0 46px}
-.hero a{color:var(--ink-fg)}
-.hero .top{display:flex;justify-content:space-between;gap:12px;font-family:'JetBrains Mono',monospace;font-size:13px}
-.hero .top a{text-decoration:none;opacity:.7}
-.prelim{border:1px solid var(--sol);color:var(--sol);border-radius:99px;padding:3px 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
-.hero .kick{color:var(--sol);margin-top:36px}
-.hero h1 b{color:var(--sol)}
-.hero .lead{font-size:clamp(18px,1.6vw,21px);max-width:66ch;opacity:.9}
-.map{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:32px}
-.map a{display:flex;flex-direction:column;justify-content:space-between;background:#0b3a4a;border:1px solid #1d5468;border-radius:14px;padding:15px;text-decoration:none;min-height:112px;transition:transform .15s,border-color .15s}
-.map a:hover{transform:translateY(-3px);border-color:var(--sol)}
-.map .who{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sol)}
-.map .name{font-weight:700;font-size:17px;line-height:1.25;margin-top:8px}
-section{padding:54px 0;border-bottom:1px solid var(--line)}
-.kick{color:var(--gold)}
-.lede{max-width:68ch;font-size:18px}
-.grid2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:start}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px}
-.stat b{display:block;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:34px;letter-spacing:-.02em;line-height:1.05;margin-bottom:4px}
-.stat span{color:var(--muted);font-size:15px;display:block}
-.stat small{display:block;color:var(--muted);font-size:13px;margin-top:8px}
-.par{display:grid;gap:8px;margin:18px 0}
-.par div{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1.4fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
-.par i{font-style:normal;text-align:center;color:var(--gold);font-weight:700}
-.par .p{font-weight:700}
-.par .c{color:var(--muted)}
-.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.card p{color:var(--muted);font-size:15.5px;margin:0}
-.why{display:grid;gap:10px;margin-top:18px}
-.why div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:13px 17px}
-.why strong{display:block;font-size:17.5px}
-.why span{color:var(--muted);font-size:15.5px}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0}
-.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;font-family:'JetBrains Mono',monospace;margin-bottom:8px}
-.step strong{display:block;font-size:16px;line-height:1.3}
-.step span{display:block;color:var(--muted);font-size:14.5px;margin-top:6px;line-height:1.4}
-.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
-.q .enun{font-size:19px;font-weight:700;margin-bottom:14px}
-.q button{display:block;width:100%;text-align:left;font:inherit;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;cursor:pointer;color:var(--fg)}
-.q button:hover{border-color:var(--accent)}
-.q button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 9%,#fff)}
-.q button.mal{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 7%,#fff)}
-.q .letra{font-family:'JetBrains Mono',monospace;font-weight:700;margin-right:10px;color:var(--muted)}
-.fb{margin-top:14px;border-radius:12px;padding:14px 16px;background:var(--bg);display:none}
-.fb.on{display:block}
-.fb h3{font-size:17px}
-.fb p{font-size:15.5px;margin:4px 0}
-.fb .lab{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-top:8px}
-.side p{max-width:52ch}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:10px}
-.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
-.tl{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
-.tl li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;padding:12px 0;border-top:1px solid var(--line)}
-.tl li b{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:var(--gold);padding-top:3px}
-.estado{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-.estado ul{margin:6px 0 0;padding-left:20px}
-.estado li{margin:4px 0;font-size:15.5px}
-.note{color:var(--muted);font-size:14.5px}
-.hero .aviso{max-width:78ch;font-size:15px;opacity:.85;border-left:3px solid var(--sol);padding-left:14px;margin-top:16px}
-.btn.sol{background:var(--sol);color:#16161c}
-.btn.alt-h{background:transparent;color:var(--ink-fg);border:2px solid var(--ink-fg)}
-.borrador{background:color-mix(in srgb,var(--bad) 7%,#fff);border:1px solid color-mix(in srgb,var(--bad) 35%,var(--line));border-radius:12px;padding:14px 18px;margin:18px 0 4px;max-width:90ch}
-footer{padding:28px 0 48px;color:var(--muted);font-size:14.5px}
-footer ol{padding-left:20px}footer li{margin:4px 0}
-@media (max-width:1050px){.map{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:860px){.grid2,.estado{grid-template-columns:1fr}.stats,.tres{grid-template-columns:1fr}.tl li{grid-template-columns:1fr;gap:2px}section{padding:40px 0}}
-@media (max-width:560px){.map{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -16px 0;padding:0 16px 6px;scrollbar-width:none}.map a{flex:0 0 58%;scroll-snap-align:start}.steps{grid-template-columns:1fr}.btn{width:100%;text-align:center}.par div{grid-template-columns:1fr;gap:2px}.par i{display:none}}
+body{margin:0;background:#fff;color:var(--body);font:400 17px/1.62 var(--sans);-webkit-text-size-adjust:100%;overflow-x:clip}
+.w{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+a{color:var(--az);text-underline-offset:3px}
+section[id]{scroll-margin-top:72px}
+button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--az);outline-offset:2px}
+.barra{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.barra .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px}
+.marca{text-decoration:none;color:var(--ink);font:600 21px/1 var(--serif)}.marca b{color:var(--oro);font-weight:600}
+.barra nav{display:flex;gap:22px;align-items:center;font:500 14px/1 var(--sans)}.barra nav a{color:var(--body);text-decoration:none}
+.bot{display:inline-block;font:600 14px/1 var(--sans);padding:10px 15px;border:1px solid var(--navy);border-radius:4px;color:var(--navy);text-decoration:none;background:#fff}
+.bot.pp{background:var(--navy);color:#fff}
+@media(max-width:820px){.barra nav{gap:12px}.barra nav a:not(.bot){display:none}.barra nav .bot{padding:9px 11px}}
+.rot{font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--az);margin:0 0 12px}
+.ap{border-top:2px solid var(--navy);padding-top:12px;margin-top:clamp(48px,7vw,84px)}
+h2{font:500 clamp(26px,3.2vw,36px)/1.18 var(--serif);color:var(--ink);margin:0 0 10px;letter-spacing:-.005em;max-width:24em}
+.lead{font:400 clamp(18px,1.8vw,21px)/1.5 var(--serif);color:#4B5563;margin:0 0 22px;max-width:40em}
+h3{font:600 19px/1.3 var(--serif);color:var(--ink);margin:22px 0 6px}
+p{margin:0 0 14px}.nota{font-size:13.5px;line-height:1.5;color:var(--mute)}
+.dos{display:grid;grid-template-columns:1fr;gap:26px 48px;align-items:start}.dos>*{min-width:0}@media(min-width:900px){.dos{grid-template-columns:1fr 1fr}}
+.cq{display:block;font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--az);margin:0 0 9px}
+.cita{border-top:3px solid var(--oro);padding-top:10px;margin:22px 0 4px;font:600 clamp(19px,2vw,22px)/1.32 var(--serif);color:var(--ink);max-width:26em}
+.cita.chica{font:400 16px/1.55 var(--sans);color:var(--body);max-width:44em}
+/* la pregunta: hay que elegir una */
+.enun{font:400 clamp(21px,2.4vw,27px)/1.38 var(--serif);color:var(--ink);margin:6px 0 20px;max-width:34em}
+.ops{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:760px){.ops{grid-template-columns:repeat(4,1fr)}}
+.op{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;align-items:start;text-align:left;border:1px solid #C9CFDA;border-radius:4px;background:#fff;padding:14px 16px;cursor:pointer;transition:border-color .15s,background .25s,opacity .25s}
+@media(min-width:760px){.op{grid-template-columns:1fr;padding:18px 16px 16px}}
+.op b{font:500 clamp(28px,3vw,38px)/1 var(--serif);color:var(--ink)}.op span{font-size:15px;line-height:1.4}
+.op:hover{border-color:var(--navy)}
+.op.no{opacity:.45}.op.ok{background:var(--az);border-color:var(--az);color:#fff}.op.ok b{color:#fff}.op.mal{border-color:var(--oro);box-shadow:inset 0 0 0 1px var(--oro)}
+.resp{margin-top:8px}.resp[hidden]{display:none}
+.resp dl{margin:0}.resp dt{font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--az);margin-top:16px}.resp dd{margin:6px 0 0;font:400 17px/1.5 var(--serif);color:var(--ink)}
+/* filas numeradas */
+.tres{list-style:none;margin:0;padding:0;counter-reset:n}
+.tres li{counter-increment:n;display:grid;grid-template-columns:1fr;gap:4px 28px;border-top:1px solid var(--line);padding:22px 0}.tres li:first-child{border-top:0;padding-top:8px}
+@media(min-width:760px){.tres li{grid-template-columns:64px minmax(0,5fr) minmax(0,6fr)}}
+@media(max-width:759px){.tres li{grid-template-columns:auto minmax(0,1fr);gap:6px 12px;align-items:baseline}.tres li::before{font-size:27px;line-height:1.2}.tres p{grid-column:1/-1}}
+.tres li::before{content:counter(n);font:500 clamp(34px,4vw,48px)/1 var(--serif);color:var(--az)}
+.tres h3{font:600 clamp(21px,2.3vw,26px)/1.25 var(--serif);margin:0;max-width:17em}.tres p{margin:0;max-width:38em}
+.tres.q li::before{color:var(--oro)}
+.guia{background:var(--tinte);padding:18px 20px;margin-top:clamp(30px,4vw,48px)}.guia ul{margin:0;padding-left:20px}.guia li{margin-bottom:4px}
+/* cifras grandes */
+.cf{display:grid;grid-template-columns:1fr;gap:16px 34px;border-top:2px solid var(--navy);margin-top:22px;padding-top:14px}@media(min-width:720px){.cf{grid-template-columns:repeat(3,1fr)}}
+.cf b{display:block;font:500 clamp(40px,5vw,60px)/1.05 var(--serif);color:var(--az);font-variant-numeric:tabular-nums}.cf span{font-size:14.5px;line-height:1.45;display:block;max-width:24em}
+.cf small{display:block;font-size:12.5px;color:var(--mute);margin-top:6px}
+.dp{margin:0}.dp dt{font:600 20px/1.3 var(--serif);color:var(--ink);margin-top:16px}.dp dt:first-child{margin-top:0}.dp dd{margin:4px 0 0;font-size:15.5px;line-height:1.55}
+/* figura, como en el informe */
+.fig{background:var(--tinte);padding:18px 20px 14px;margin:0}
+.fig .ft{font:700 14.5px/1.35 var(--sans);color:var(--ink);margin:0 0 12px}
+.fig .pie{font-size:13px;line-height:1.45;color:var(--mute);margin:10px 0 0}
+table.t{border-collapse:collapse;width:100%;font-size:15px}
+.t th{font:700 10.5px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-align:left;padding:8px;border-top:1px solid var(--navy);border-bottom:1px solid var(--navy)}
+.t td{padding:9px 8px;border-bottom:1px solid #DCE1E8;color:var(--ink)}.t td:first-child{font-weight:600;width:46%}
+/* portada */
+.hero{padding-top:clamp(28px,5vw,60px)}
+.chip{display:inline-block;background:var(--az);color:#fff;font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;margin-bottom:22px}
+h1{font:500 clamp(38px,5.8vw,72px)/1.06 var(--serif);letter-spacing:-.015em;color:var(--ink);margin:0;max-width:15em}h1 span{display:block;color:var(--oro)}
+.hero .lead{margin-top:20px}
+.acc{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.aviso{font-size:14px;line-height:1.5;color:var(--mute);max-width:52em;margin-top:18px}
+.lam{position:relative;margin-top:clamp(26px,4vw,44px);height:clamp(300px,44vw,520px);background:var(--cel);border-radius:6px;overflow:hidden;isolation:isolate}
+.lam::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .5  0 0 0 0 .6  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+.papel{position:absolute;z-index:1;left:20%;top:-12%;width:92%;height:128%;background-color:#FDFDFB;background-image:linear-gradient(#DCE3EC 1px,transparent 1px),linear-gradient(90deg,#DCE3EC 1px,transparent 1px);background-size:clamp(18px,2.2vw,28px) clamp(18px,2.2vw,28px);transform:rotate(-7deg);box-shadow:0 1px 2px rgba(11,31,58,.18),0 18px 40px rgba(11,31,58,.14)}
+.papel svg{position:absolute;left:23%;top:34%;width:60%;height:auto;overflow:visible}
+.tapa{position:absolute;z-index:2;left:clamp(14px,6%,70px);top:50%;height:86%;aspect-ratio:210/297;transform:translateY(-50%) rotate(4deg);box-shadow:0 2px 4px rgba(11,31,58,.25),0 24px 50px rgba(11,31,58,.3);background:#fff}
+.tapa img{display:block;width:100%;height:100%}
+@media(max-width:640px){.papel{left:34%}.papel svg{left:27%;width:44%;top:38%}.tapa{height:78%}}
+/* descargas */
+.ls{border-bottom:1px solid var(--navy)}
+.ls a{display:grid;grid-template-columns:1fr auto;gap:2px 18px;align-items:baseline;border-top:1px solid var(--line);padding:14px 0;text-decoration:none;color:var(--body)}
+.ls a:first-child{border-top:1px solid var(--navy)}
+@media(min-width:720px){.ls a{grid-template-columns:1.4fr 2.4fr auto}}
+.ls .i{font:600 19px/1.3 var(--serif);color:var(--ink)}.ls .m{font-size:13.5px;color:var(--mute)}.ls .lk{font:600 13.5px/1.3 var(--sans);color:var(--az)}
+@media(max-width:719px){.ls .m{grid-column:1/-1}.ls .lk{grid-row:1;grid-column:2}}
+footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--line);padding-block:26px 56px;font-size:13.5px;color:var(--mute)}
+footer ol{padding-left:18px}footer li{margin-bottom:4px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="hero">
-<div class="wrap">
-<div class="top"><a href="/">← eligiendomicamino.org</a><span class="prelim">Versión preliminar</span></div>
-<div class="mono kick">Desafío PISA 2028 · documento de trabajo</div>
-<h1>Aprender lo que PISA mide, <b>sin preparar para la prueba.</b></h1>
-<p class="lead">Una práctica semanal de 30 minutos para que los estudiantes de tercer y cuarto año de los colegios públicos de Lima afiancen las habilidades que el Currículo Nacional ya pide.</p>
-<p class="aviso">Es una propuesta preliminar preparada por un equipo del Banco Mundial para conversar con el Ministerio de Educación del Perú y la Dirección Regional de Educación de Lima Metropolitana. No ha sido acordada con ellos. Cualquier decisión sobre su aplicación corresponde a las autoridades educativas del Perú.</p>
-<div class="btns"><a class="btn sol" href="desafio-pisa-2028-preliminar.pdf">Documento del plan (PDF)</a><a class="btn alt-h" href="banco-tercer-anio-preliminar.xlsx">Banco de tercer año (Excel)</a></div>
-<nav class="map" aria-label="Secciones">
-<a href="#ejemplo"><div class="who">Para probar</div><div class="name">Una pregunta del banco</div></a>
-<a href="#plan"><div class="who">El plan</div><div class="name">Qué es y qué hace</div></a>
-<a href="#banco"><div class="who">El banco</div><div class="name">Tercer año, Perú</div></a>
-<a href="#pisa"><div class="who">PISA</div><div class="name">Las bases, no la prueba</div></a>
-<a href="#medir"><div class="who">Para saber</div><div class="name">Si funciona</div></a>
-</nav>
-</div>
-</header>
-<main>
+<div class="barra"><div class="w"><a class="marca" href="#">Desafío <b>PISA 2028</b></a>
+<nav><a href="#corto">La versión corta</a><a href="#plan">El plan</a><a href="#banco">El banco</a><a href="#pisa">PISA</a><a class="bot" href="#descargas">Descargar</a></nav></div></div>
 
-<section id="ejemplo">
-<div class="wrap grid2">
-<div class="side">
-<div class="mono kick">01 · Pruebe una pregunta</div>
-<h2>Cada respuesta equivocada dice qué pasó.</h2>
-<p>Las opciones incorrectas no son al azar: cada una sale de un error frecuente. Elija una y vea lo que la plataforma le mostraría al estudiante.</p>
-<p class="note">Pregunta de razonar del subtema de expresión decimal de un número racional, Texto de Matemática 3.</p>
-</div>
-<div class="q" id="preg">
-<div class="enun">Teo afirma: &quot;La fracción 5/4 da un decimal periódico, porque 5 no se puede dividir exacto entre 4&quot;. ¿Es correcta su afirmación?</div>
-<button type="button" data-i="0"><span class="letra">A</span>Sí, porque 5 ÷ 4 = 1,25 tiene cifras después de la coma</button><button type="button" data-i="1"><span class="letra">B</span>No, porque 5 ÷ 4 = 1,25 es exacta</button><button type="button" data-i="2"><span class="letra">C</span>No, porque 4 ÷ 5 = 0,8 es exacta</button><button type="button" data-i="3"><span class="letra">D</span>No, porque es mayor que 1 y no puede ser periódica</button>
-<div class="fb" id="fb"></div>
-</div>
-</div>
-</section>
+<header class="hero"><div class="w">
+  <div class="chip">Versión preliminar · Diciembre 2026</div>
+  <h1>Aprender lo que PISA mide<span>sin preparar para la prueba</span></h1>
+  <p class="lead">Una práctica semanal de 30 minutos para que los estudiantes de tercer y cuarto año de los colegios públicos de Lima afiancen las habilidades que el Currículo Nacional ya pide.</p>
+  <div class="acc"><a class="bot pp" href="desafio-pisa-2028-preliminar.pdf">Leer el plan en PDF</a><a class="bot" href="banco-tercer-anio-preliminar.xlsx">Banco de tercer año (Excel)</a></div>
+  <p class="aviso">Propuesta preliminar preparada por un equipo del Banco Mundial para conversar con el Ministerio de Educación del Perú y la Dirección Regional de Educación de Lima Metropolitana. No ha sido acordada con ellos. Cualquier decisión sobre su aplicación corresponde a las autoridades educativas del Perú.</p>
+  <div class="lam" role="img" aria-label="La tapa del plan apoyada sobre una hoja cuadriculada con cien marcas de conteo; 34 están en azul."><div class="papel"><svg viewBox="0 0 1000 250" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M14.0 28.7 L13.1 89.2" stroke="#1D4ED8" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M33.3 30.6 L36.1 90.1" stroke="#1D4ED8" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M52.6 28.0 L51.7 94.5" stroke="#1D4ED8" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M71.9 31.3 L72.2 94.8" stroke="#1D4ED8" stroke-width="4.2" stroke-linecap="round" fill="none"/><path d="M91.2 30.3 L90.0 90.8" stroke="#1D4ED8" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M114.5 29.7 L112.9 92.0" stroke="#1D4ED8" stroke-width="5.3" stroke-linecap="round" fill="none"/><path d="M133.8 28.4 L133.6 93.5" stroke="#1D4ED8" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M153.1 30.6 L152.1 91.1" stroke="#1D4ED8" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M172.4 29.5 L172.7 90.7" stroke="#1D4ED8" stroke-width="4.2" stroke-linecap="round" fill="none"/><path d="M191.7 30.7 L193.0 92.2" stroke="#1D4ED8" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M215.0 31.2 L214.1 90.1" stroke="#1D4ED8" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M234.3 30.6 L234.4 93.3" stroke="#1D4ED8" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M253.6 30.0 L254.9 94.6" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M272.9 29.0 L275.5 91.3" stroke="#1D4ED8" stroke-width="5.3" stroke-linecap="round" fill="none"/><path d="M292.2 30.7 L293.9 93.6" stroke="#1D4ED8" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M315.5 30.1 L317.2 94.3" stroke="#1D4ED8" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M334.8 31.5 L332.5 92.5" stroke="#1D4ED8" stroke-width="5.0" stroke-linecap="round" fill="none"/><path d="M354.1 30.6 L355.2 92.5" stroke="#1D4ED8" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M373.4 31.5 L371.8 89.0" stroke="#1D4ED8" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M392.7 29.9 L394.1 90.4" stroke="#1D4ED8" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M416.0 28.0 L417.9 94.3" stroke="#1D4ED8" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M435.3 29.5 L437.1 94.0" stroke="#1D4ED8" stroke-width="5.1" stroke-linecap="round" fill="none"/><path d="M454.6 30.9 L457.0 94.3" stroke="#1D4ED8" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M473.9 31.3 L476.8 90.5" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M493.2 31.9 L495.4 91.7" stroke="#1D4ED8" stroke-width="4.2" stroke-linecap="round" fill="none"/><path d="M516.5 31.3 L515.3 89.9" stroke="#1D4ED8" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M535.8 30.1 L536.9 95.0" stroke="#1D4ED8" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M555.1 31.1 L556.6 89.2" stroke="#1D4ED8" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M574.4 29.4 L576.2 89.3" stroke="#1D4ED8" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M593.7 31.6 L596.2 93.3" stroke="#1D4ED8" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M617.0 29.5 L619.9 90.4" stroke="#1D4ED8" stroke-width="5.1" stroke-linecap="round" fill="none"/><path d="M636.3 30.1 L635.1 92.4" stroke="#1D4ED8" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M655.6 28.2 L657.8 94.3" stroke="#1D4ED8" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M674.9 29.9 L673.6 92.7" stroke="#1D4ED8" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M694.2 31.7 L696.0 93.8" stroke="#9CA3AF" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M717.5 30.5 L717.8 93.4" stroke="#9CA3AF" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M736.8 29.4 L735.9 92.3" stroke="#9CA3AF" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M756.1 30.2 L753.5 91.2" stroke="#9CA3AF" stroke-width="5.1" stroke-linecap="round" fill="none"/><path d="M775.4 29.4 L777.0 89.1" stroke="#9CA3AF" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M794.7 31.4 L797.2 94.4" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M818.0 31.2 L818.5 91.7" stroke="#9CA3AF" stroke-width="5.3" stroke-linecap="round" fill="none"/><path d="M837.3 29.1 L838.3 94.1" stroke="#9CA3AF" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M856.6 28.7 L859.5 91.7" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M875.9 28.5 L877.4 92.0" stroke="#9CA3AF" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M895.2 29.1 L895.5 90.1" stroke="#9CA3AF" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M918.5 29.8 L920.2 89.6" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M937.8 29.0 L940.7 91.0" stroke="#9CA3AF" stroke-width="5.0" stroke-linecap="round" fill="none"/><path d="M957.1 30.2 L956.6 93.2" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M976.4 28.1 L979.2 93.2" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M995.7 30.0 L996.6 90.3" stroke="#9CA3AF" stroke-width="4.2" stroke-linecap="round" fill="none"/><path d="M14.0 122.4 L16.4 184.7" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M33.3 122.9 L31.5 181.2" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M52.6 122.6 L52.6 184.6" stroke="#9CA3AF" stroke-width="5.0" stroke-linecap="round" fill="none"/><path d="M71.9 123.5 L72.7 184.9" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M91.2 123.1 L89.0 183.3" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M114.5 123.2 L112.0 181.3" stroke="#9CA3AF" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M133.8 120.3 L132.4 182.2" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M153.1 120.4 L154.7 182.8" stroke="#9CA3AF" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M172.4 121.0 L173.0 186.3" stroke="#9CA3AF" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M191.7 120.8 L193.2 186.1" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M215.0 120.9 L215.2 182.1" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M234.3 120.2 L232.4 181.3" stroke="#9CA3AF" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M253.6 123.7 L252.9 185.2" stroke="#9CA3AF" stroke-width="5.1" stroke-linecap="round" fill="none"/><path d="M272.9 120.5 L270.5 181.7" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M292.2 122.7 L294.9 181.6" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M315.5 123.7 L313.8 186.3" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M334.8 123.8 L333.5 183.5" stroke="#9CA3AF" stroke-width="5.1" stroke-linecap="round" fill="none"/><path d="M354.1 120.1 L354.0 182.3" stroke="#9CA3AF" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M373.4 121.4 L374.6 182.2" stroke="#9CA3AF" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M392.7 121.3 L393.0 183.3" stroke="#9CA3AF" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M416.0 123.0 L415.6 181.7" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M435.3 121.2 L437.8 182.3" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M454.6 122.2 L453.1 184.1" stroke="#9CA3AF" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M473.9 120.7 L475.0 184.2" stroke="#9CA3AF" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M493.2 123.8 L492.7 186.9" stroke="#9CA3AF" stroke-width="4.2" stroke-linecap="round" fill="none"/><path d="M516.5 122.2 L514.7 184.9" stroke="#9CA3AF" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M535.8 122.9 L533.4 182.5" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M555.1 123.2 L555.8 182.9" stroke="#9CA3AF" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M574.4 122.0 L575.3 186.8" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M593.7 121.6 L594.1 184.3" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M617.0 121.7 L616.5 181.0" stroke="#9CA3AF" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M636.3 123.5 L638.2 186.9" stroke="#9CA3AF" stroke-width="4.3" stroke-linecap="round" fill="none"/><path d="M655.6 120.9 L655.9 182.5" stroke="#9CA3AF" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M674.9 122.3 L675.5 181.8" stroke="#9CA3AF" stroke-width="4.5" stroke-linecap="round" fill="none"/><path d="M694.2 120.8 L691.6 183.3" stroke="#9CA3AF" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M717.5 121.7 L719.5 183.8" stroke="#9CA3AF" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M736.8 120.9 L733.9 182.7" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M756.1 121.0 L755.0 183.7" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M775.4 120.0 L774.1 185.6" stroke="#9CA3AF" stroke-width="4.9" stroke-linecap="round" fill="none"/><path d="M794.7 120.4 L796.7 184.0" stroke="#9CA3AF" stroke-width="4.6" stroke-linecap="round" fill="none"/><path d="M818.0 121.6 L817.3 184.9" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M837.3 121.6 L837.6 184.9" stroke="#9CA3AF" stroke-width="5.1" stroke-linecap="round" fill="none"/><path d="M856.6 120.5 L857.3 184.4" stroke="#9CA3AF" stroke-width="4.2" stroke-linecap="round" fill="none"/><path d="M875.9 120.4 L878.0 185.8" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M895.2 123.4 L897.1 182.6" stroke="#9CA3AF" stroke-width="4.8" stroke-linecap="round" fill="none"/><path d="M918.5 121.2 L920.4 184.9" stroke="#9CA3AF" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M937.8 123.8 L938.9 186.5" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><path d="M957.1 122.1 L958.8 181.2" stroke="#9CA3AF" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M976.4 121.5 L975.4 183.8" stroke="#9CA3AF" stroke-width="4.7" stroke-linecap="round" fill="none"/><path d="M995.7 120.9 L993.4 184.5" stroke="#9CA3AF" stroke-width="5.4" stroke-linecap="round" fill="none"/><text x="14" y="232" font-family="Source Serif 4,Georgia,serif" font-style="italic" font-size="25" fill="#111827">34 de cada 100 estudiantes de 15 años del Perú llegaron al nivel 2 en PISA 2022.</text></svg></div><div class="tapa"><img src="tapa.jpg" alt="" width="840" height="1188"></div></div>
+</div></header>
 
-<section id="plan">
-<div class="wrap">
-<div class="mono kick">02 · El plan</div>
-<h2>Treinta minutos por semana, en la sala de cómputo, con su docente.</h2>
-<p class="lede">Se propone para la promoción que cursará tercer año en 2027 y cuarto año en 2028, y que por su edad podría participar en PISA 2028. La propuesta plantea como meta que cada sección cumpla al menos 15 semanas de práctica en el año.</p>
-<div class="steps">
-<div class="step"><b>1</b><strong>Una habilidad por pregunta</strong><span>Cada subtema del Texto de Matemática 3 partido en habilidades pequeñas.</span></div>
-<div class="step"><b>2</b><strong>El error, explicado</strong><span>Qué hizo, una pista y otra pregunta parecida con ese mismo error.</span></div>
-<div class="step"><b>3</b><strong>Razonar desde el principio</strong><span>¿Quién tiene razón y por qué? ¿Tiene sentido este resultado?</span></div>
-<div class="step"><b>4</b><strong>Situaciones</strong><span>Un contexto, una tabla o un gráfico y varias preguntas, con un ejemplo resuelto antes.</span></div>
-<div class="step"><b>5</b><strong>Simulacros y repaso</strong><span>Con un formato parecido al de PISA. La semana siguiente, el docente repasa lo que más se falló.</span></div>
-</div>
-<p class="note">Decide el docente: el plan de semanas es una propuesta en el orden del texto, y cada clase llega preparada. La plataforma no genera respuestas con inteligencia artificial en el momento: todo es contenido ya escrito.</p>
-</div>
-</section>
+<section id="pregunta"><div class="w">
+  <div class="ap"><p class="rot">Antes de seguir, una pregunta del banco</p><h2>¿Qué le contesta usted a Teo?</h2></div>
+  <p class="enun">Teo afirma: &quot;La fracción 5/4 da un decimal periódico, porque 5 no se puede dividir exacto entre 4&quot;. ¿Es correcta su afirmación?</p>
+  <div class="ops" id="ops"><button type="button" class="op" data-i="0"><b>A</b><span>Sí, porque 5 ÷ 4 = 1,25 tiene cifras después de la coma</span></button><button type="button" class="op" data-i="1"><b>B</b><span>No, porque 5 ÷ 4 = 1,25 es exacta</span></button><button type="button" class="op" data-i="2"><b>C</b><span>No, porque 4 ÷ 5 = 0,8 es exacta</span></button><button type="button" class="op" data-i="3"><b>D</b><span>No, porque es mayor que 1 y no puede ser periódica</span></button></div>
+  <div class="resp" id="resp" hidden><div class="dos"><p class="cita" id="rq"></p><dl id="rd"></dl></div></div>
+  <p class="nota" style="margin-top:18px">Cada opción equivocada sale de un error frecuente, y la plataforma le dice al estudiante cuál cree que cometió. Pregunta de razonar del Texto de Matemática 3, subtema de expresión decimal de un número racional.</p>
+</div></section>
 
-<section id="banco">
-<div class="wrap">
-<div class="mono kick">03 · El banco de tercer año</div>
-<h2>Lo que incluye el paquete.</h2>
-<div class="stats">
-<div class="stat"><b>75</b><span>subtemas del Texto de Matemática 3, partidos en 366 habilidades, cada una con sus errores frecuentes.</span></div>
-<div class="stat"><b>2.299</b><span>preguntas con solución y una pista por cada error: 1.470 escritas para tercer año y 829 de repaso de las bases, del banco de quinto año.</span></div>
-<div class="stat"><b>259</b><span>de esas preguntas son de razonar y 334, de encontrar el error en la resolución de otro estudiante.</span></div>
-<div class="stat"><b>361</b><span>ejemplos resueltos que muestran el error al lado de la solución.</span></div>
-<div class="stat"><b>147</b><span>situaciones de varias preguntas (378 preguntas en total).</span></div>
-<div class="stat"><b>3</b><span>simulacros, 68 lecciones cortas y 70 clases preparadas para el docente.</span></div>
-</div>
-<div class="borrador"><strong>Es un borrador.</strong> El material se preparó con herramientas de inteligencia artificial a partir del Texto de Matemática 3 y pasó revisiones automáticas contra la página del texto. Todavía no lo han revisado docentes de Matemática: esa revisión es el próximo paso y se hará antes de cualquier uso con estudiantes. Hasta entonces puede contener errores y no debe usarse en el aula.</div>
-<div class="btns"><a class="btn" href="banco-tercer-anio-preliminar.xlsx">Banco de tercer año (Excel)</a></div>
-<p class="note">El Excel trae las 1.470 preguntas escritas para tercer año, con el error que revela cada opción y la solución, y las habilidades y errores de cada subtema. No trae las preguntas de repaso del banco de quinto año, las situaciones ni los simulacros.</p>
-</div>
-</section>
+<section id="corto"><div class="w">
+  <div class="ap"><p class="rot">La versión corta</p><h2>Tres mensajes principales</h2></div>
+  <ol class="tres">
+    <li><h3><a href="#pisa">PISA mide lo que el currículo ya pide.</a></h3><p>PISA no evalúa el currículo, pero el Ministerio de Educación relaciona sus cuatro contenidos con los cuatro tipos de situaciones del Currículo Nacional. El plan se apoya en esa relación.</p></li>
+    <li><h3><a href="#pisa">Las bases primero, no la prueba.</a></h3><p>Las mayores dificultades están en las preguntas de pocos pasos. Ahí ayuda una práctica regular, con ejemplos resueltos y respuesta inmediata, más que ensayar preguntas difíciles.</p></li>
+    <li><h3><a href="#plan">Treinta minutos por semana, con su docente.</a></h3><p>Un banco de preguntas que detecta el error de cada estudiante y lo corrige, con razonar y situaciones de varias preguntas desde tercer año.</p></li>
+  </ol>
+  <div class="guia"><p class="rot">Lo que falta</p><ul><li>La revisión de docentes de Matemática de todo el material de tercer año.</li><li>El material de cuarto año, que se prepararía durante 2027.</li><li>El acuerdo con el Ministerio de Educación y la DRELM.</li></ul></div>
+</div></section>
 
-<section id="pisa">
-<div class="wrap">
-<div class="mono kick">04 · Cómo ayuda en PISA</div>
-<h2>PISA mide lo que el currículo ya pide.</h2>
-<p class="lede">PISA no evalúa el currículo, pero el Ministerio de Educación relaciona sus cuatro contenidos con los cuatro tipos de situaciones del Currículo Nacional. El plan se apoya en esa relación: afianzar en tercer y cuarto año lo que el currículo pide.</p>
-<div class="par">
-<div><span class="p">Cantidad</span><i>→</i><span class="c">Cantidad</span></div>
-<div><span class="p">Cambio y relaciones</span><i>→</i><span class="c">Regularidad, equivalencia y cambio</span></div>
-<div><span class="p">Espacio y forma</span><i>→</i><span class="c">Forma, movimiento y localización</span></div>
-<div><span class="p">Datos e incertidumbre</span><i>→</i><span class="c">Gestión de datos e incertidumbre</span></div>
-</div>
-<p class="note">Contenidos de PISA y situaciones del Currículo Nacional, según el Ministerio de Educación (2023).</p>
-<p class="lede" style="margin-top:26px">Lo que cambia es la forma. Tres cosas que PISA pide y que este plan refuerza:</p>
-<div class="tres">
-<div class="card"><h3>Situaciones</h3><p>Un contexto real y varias preguntas sobre él, no ejercicios sueltos.</p></div>
-<div class="card"><h3>Lectura</h3><p>Entender el texto antes de hacer la cuenta.</p></div>
-<div class="card"><h3>Razonar</h3><p>Justificar o decidir si un argumento vale.</p></div>
-</div>
-<h2 style="margin-top:40px">Las bases primero.</h2>
-<div class="stats">
-<div class="stat"><b>66 %</b><span>de los estudiantes de 15 años del Perú quedó por debajo del nivel 2 de Matemática en PISA 2022.</span><small>OCDE, PISA 2022</small></div>
-<div class="stat"><b>53 %</b><span>acertó la pregunta publicada más fácil de Matemática de PISA 2022.</span><small>OCDE, PISA 2022, acierto por pregunta</small></div>
-<div class="stat"><b>12,5 %</b><span>de los estudiantes de segundo año de los colegios públicos de Lima llegó al nivel satisfactorio en Matemática.</span><small>Ministerio de Educación, ENLA 2025</small></div>
-</div>
-<div class="why">
-<div><strong>Las mayores dificultades están en las preguntas de pocos pasos.</strong><span>Ahí es donde una práctica regular puede ayudar, con ejemplos resueltos y respuesta inmediata.</span></div>
-<div><strong>Resolver problemas depende de tener firmes las habilidades.</strong><span>Con ellas firmes, el estudiante puede pensar en la situación; si no, la atención se va en la cuenta.</span></div>
-<div><strong>Lo que sirve para PISA sirve para el estudiante.</strong><span>Esas habilidades le sirven en cualquier evaluación, incluida PISA, y en lo que estudie después.</span></div>
-</div>
-</div>
-</section>
+<section id="plan"><div class="w">
+  <div class="ap"><p class="rot">El plan</p><h2>Qué es y qué hace</h2>
+  <p class="lead">Se propone para la promoción que cursará tercer año en 2027 y cuarto año en 2028, y que por su edad podría participar en PISA 2028.</p></div>
+  <div class="cf" style="margin-top:0"><div><b>30 min</b><span>de práctica por semana en la sala de cómputo, con su docente presente.</span></div><div><b>15</b><span>semanas cumplidas en el año como mínimo, la meta que plantea la propuesta para cada sección.</span></div><div><b>2 años</b><span>de acompañamiento: tercer año en 2027 y cuarto año en 2028.</span></div></div>
+  <h3 style="margin-top:44px">Cada semana, el estudiante practica así</h3>
+  <ol class="tres q">
+    <li><h3>Una habilidad por pregunta</h3><p>Cada subtema del Texto de Matemática 3 está partido en habilidades pequeñas, y cada pregunta mide una sola.</p></li>
+    <li><h3>El error, explicado</h3><p>Si se equivoca, ve qué creemos que hizo, la regla, una pista y después otra pregunta parecida con ese mismo error.</p></li>
+    <li><h3>Razonar desde el principio</h3><p>¿Quién tiene razón y por qué? ¿Cuál justificación es correcta? ¿Tiene sentido este resultado?</p></li>
+    <li><h3>Situaciones de varias preguntas</h3><p>Un contexto, una tabla o un gráfico, y tres o cuatro preguntas, con una situación parecida ya resuelta antes de empezar.</p></li>
+    <li><h3>Simulacros y repaso</h3><p>Con un formato parecido al de PISA. La semana siguiente, el docente repasa con la sección lo que más se falló.</p></li>
+  </ol>
+  <p class="cita chica"><span class="cq">Decide el docente</span>El plan de semanas es una propuesta en el orden del texto, y cada clase llega preparada. La plataforma no genera respuestas con inteligencia artificial en el momento: todo es contenido ya escrito.</p>
+</div></section>
 
-<section id="medir">
-<div class="wrap">
-<div class="mono kick">05 · Cómo sabremos si funciona</div>
-<h2>No prometemos un puntaje.</h2>
-<p class="lede">Lo que el plan busca es que más estudiantes practiquen cada semana lo que el currículo pide, y medir si más de ellos resuelven lo básico.</p>
-<div class="tres">
-<div class="card"><h3>Semanas cumplidas</h3><p>Cuántas secciones y colegios cumplen la práctica, semana a semana.</p></div>
-<div class="card"><h3>Simulacros</h3><p>A mitad y fin de tercer año y a mitad de cuarto: cuántos resuelven las preguntas de un paso y cuántos las de dos.</p></div>
-<div class="card"><h3>Sin ayuda</h3><p>Lo que se acierta mientras se practica no dice lo que se sabe. Lo que se informa sale de simulacros supervisados, de un solo intento.</p></div>
-</div>
-</div>
-</section>
-</main>
-<footer>
-<div class="wrap">
-<p><b>Versión preliminar</b>, 18 de diciembre de 2026. Documento de trabajo preparado por personal del Banco Mundial.</p>
-<p>Este documento es un trabajo preliminar preparado por personal del Banco Mundial. Los hallazgos, interpretaciones y conclusiones que contiene no reflejan necesariamente la opinión del Banco Mundial, de su Directorio Ejecutivo ni de los gobiernos que estos representan. El Banco Mundial no garantiza la exactitud de los datos incluidos. No constituye un acuerdo ni un compromiso del Banco Mundial ni del Gobierno del Perú.</p>
-<p>PISA es un programa de la Organización para la Cooperación y el Desarrollo Económicos (OCDE). Este plan y sus materiales no son productos de la OCDE, no han sido elaborados ni revisados por ella y no cuentan con su aval. Las preguntas de los simulacros no son preguntas de PISA.</p>
-<p>Fuentes:</p><ol><li>OCDE, PISA 2022: resultados del Perú en Matemática (391 puntos; 34 % en el nivel 2 o más). <a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en.html">www.oecd.org</a></li><li>OCDE, base de datos de PISA 2022, compendio de preguntas de Matemática con el acierto por país. <a href="https://www.oecd.org/en/data/datasets/pisa-2022-database.html">www.oecd.org</a></li><li>Ministerio de Educación (2023), Aportes pedagógicos de PISA 2022: desarrollo de la competencia matemática, pp. 10 y 11. <a href="https://repositorio.minedu.gob.pe/handle/20.500.12799/10224">repositorio.minedu.gob.pe</a></li><li>Ministerio de Educación, Evaluación Nacional de Logros de Aprendizaje 2025, segundo año de secundaria, Lima Metropolitana, colegios públicos (SICRECE). <a href="https://sicrece.minedu.gob.pe/">sicrece.minedu.gob.pe</a></li></ol>
-</div>
-</footer>
+<section id="banco"><div class="w">
+  <div class="ap"><p class="rot">El banco de tercer año</p><h2>Lo que incluye el paquete</h2></div>
+  <div class="cf" style="margin-top:0"><div><b>75</b><span>subtemas del Texto de Matemática 3, partidos en 366 habilidades, cada una con sus errores frecuentes.</span></div><div><b>2.299</b><span>preguntas con solución y una pista por cada error: 1.470 escritas para tercer año y 829 de repaso de las bases, del banco de quinto año.</span></div><div><b>147</b><span>situaciones de varias preguntas, con 378 preguntas en total.</span></div></div>
+  <div class="dos" style="margin-top:34px">
+    <dl class="dp"><dt>259 preguntas de razonar</dt><dd>Decidir quién tiene razón o qué justificación vale.</dd><dt>334 para encontrar el error de otro</dt><dd>El estudiante revisa la resolución de un compañero y marca dónde se equivocó.</dd><dt>361 ejemplos resueltos</dt><dd>Con el error al lado de la solución.</dd><dt>3 simulacros, 68 lecciones y 70 clases</dt><dd>Las clases son para los minutos previos a la sala, preparadas para el docente.</dd></dl>
+    <p class="cita chica" style="margin-top:0"><span class="cq">Es un borrador</span>El material se preparó con herramientas de inteligencia artificial a partir del Texto de Matemática 3 y pasó revisiones automáticas contra la página del texto. Todavía no lo han revisado docentes de Matemática: esa revisión es el próximo paso y se hará antes de cualquier uso con estudiantes. Hasta entonces puede contener errores y no debe usarse en el aula.</p>
+  </div>
+</div></section>
+
+<section id="pisa"><div class="w">
+  <div class="ap"><p class="rot">Cómo ayuda en PISA</p><h2>PISA mide lo que el currículo ya pide</h2>
+  <p class="lead">El plan no prepara para la prueba: ayuda a afianzar, en tercer y cuarto año, lo que el Currículo Nacional ya pide y que PISA también mide.</p></div>
+  <div class="dos">
+    <figure class="fig"><p class="ft">Contenidos de PISA y situaciones del Currículo Nacional</p>
+      <table class="t"><tr><th>PISA</th><th>Currículo Nacional</th></tr><tr><td>Cantidad</td><td>Cantidad</td></tr><tr><td>Cambio y relaciones</td><td>Regularidad, equivalencia y cambio</td></tr><tr><td>Espacio y forma</td><td>Forma, movimiento y localización</td></tr><tr><td>Datos e incertidumbre</td><td>Gestión de datos e incertidumbre</td></tr></table>
+      <p class="pie">Según el Ministerio de Educación (2023), Aportes pedagógicos de PISA 2022, p. 10. PISA no es una evaluación curricular; el Ministerio encuentra además similitudes, no una correspondencia exacta, entre los procesos de PISA y las capacidades del currículo.</p></figure>
+    <div><p>Lo que cambia es la forma. Tres cosas que PISA pide y que el plan refuerza:</p>
+      <dl class="dp"><dt>Situaciones</dt><dd>Un contexto real y varias preguntas sobre él, no ejercicios sueltos.</dd><dt>Lectura</dt><dd>Entender el texto antes de hacer la cuenta.</dd><dt>Razonar</dt><dd>Justificar o decidir si un argumento vale.</dd></dl></div>
+  </div>
+  <h3 style="margin-top:48px">Por qué las bases primero</h3>
+  <div class="cf"><div><b>34 %</b><span>de los estudiantes de 15 años del Perú llegó al nivel 2 de Matemática en PISA 2022.</span><small>OCDE, PISA 2022</small></div><div><b>53 %</b><span>acertó la pregunta publicada más fácil de Matemática de PISA 2022.</span><small>OCDE, PISA 2022, acierto por pregunta</small></div><div><b>12,5 %</b><span>de los estudiantes de segundo año de los colegios públicos de Lima llegó al nivel satisfactorio en Matemática.</span><small>Ministerio de Educación, ENLA 2025</small></div></div>
+  <ol class="tres" style="margin-top:30px">
+    <li><h3>Las dificultades están en las preguntas de pocos pasos.</h3><p>Ahí es donde una práctica regular puede ayudar, con ejemplos resueltos y respuesta inmediata.</p></li>
+    <li><h3>Resolver problemas depende de tener firmes las habilidades.</h3><p>Con ellas firmes, el estudiante puede pensar en la situación; si no, la atención se va en la cuenta.</p></li>
+    <li><h3>Lo que sirve para PISA sirve para el estudiante.</h3><p>Esas habilidades le sirven en cualquier evaluación, incluida PISA, y en lo que estudie después.</p></li>
+  </ol>
+</div></section>
+
+<section id="medir"><div class="w">
+  <div class="ap"><p class="rot">Cómo sabremos si funciona</p><h2>No prometemos un puntaje</h2>
+  <p class="lead">Lo que el plan busca es que más estudiantes practiquen cada semana lo que el currículo pide, y medir si más de ellos resuelven lo básico.</p></div>
+  <dl class="dp"><dt>Semanas cumplidas</dt><dd>Cuántas secciones y colegios cumplen la práctica, semana a semana.</dd><dt>Simulacros a mitad y fin de tercer año y a mitad de cuarto</dt><dd>Cuántos estudiantes resuelven las preguntas de un paso y cuántos las de dos.</dd><dt>Datos tomados sin ayuda</dt><dd>Lo que se acierta mientras se practica no dice lo que se sabe. Lo que se informa sale de simulacros supervisados, de un solo intento.</dd></dl>
+</div></section>
+
+<section id="descargas"><div class="w">
+  <div class="ap"><p class="rot">Descargar</p><h2>El documento del plan y el banco de tercer año</h2></div>
+  <div class="ls">
+    <a href="desafio-pisa-2028-preliminar.pdf"><span class="i">Desafío PISA 2028</span><span class="m">El plan completo, en 4 páginas: de dónde partimos, la relación con el currículo, qué hace cada semana, los simulacros y un calendario tentativo.</span><span class="lk">PDF</span></a>
+    <a href="banco-tercer-anio-preliminar.xlsx"><span class="i">Banco de tercer año</span><span class="m">Las 1.470 preguntas escritas para tercer año, con el error que revela cada opción y la solución, y las 366 habilidades con sus errores frecuentes. Borrador sin revisión de docentes.</span><span class="lk">Excel</span></a>
+  </div>
+  <p class="nota" style="margin-top:14px">El Excel no trae las preguntas de repaso del banco de quinto año, las situaciones ni los simulacros.</p>
+  <footer><p><b>Versión preliminar</b>, 18 de diciembre de 2026. Documento de trabajo preparado por personal del Banco Mundial.</p><p>Este documento es un trabajo preliminar preparado por personal del Banco Mundial. Los hallazgos, interpretaciones y conclusiones que contiene no reflejan necesariamente la opinión del Banco Mundial, de su Directorio Ejecutivo ni de los gobiernos que estos representan. El Banco Mundial no garantiza la exactitud de los datos incluidos. No constituye un acuerdo ni un compromiso del Banco Mundial ni del Gobierno del Perú.</p><p>PISA es un programa de la Organización para la Cooperación y el Desarrollo Económicos (OCDE). Este plan y sus materiales no son productos de la OCDE, no han sido elaborados ni revisados por ella y no cuentan con su aval. Las preguntas de los simulacros no son preguntas de PISA.</p><p>Fuentes:</p><ol><li>OCDE, PISA 2022: resultados del Perú en Matemática (391 puntos; 34 % en el nivel 2 o más). <a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en.html">www.oecd.org</a></li><li>OCDE, base de datos de PISA 2022, compendio de preguntas de Matemática con el acierto por país. <a href="https://www.oecd.org/en/data/datasets/pisa-2022-database.html">www.oecd.org</a></li><li>Ministerio de Educación (2023), Aportes pedagógicos de PISA 2022: desarrollo de la competencia matemática, pp. 10 y 11. <a href="https://repositorio.minedu.gob.pe/handle/20.500.12799/10224">repositorio.minedu.gob.pe</a></li><li>Ministerio de Educación, Evaluación Nacional de Logros de Aprendizaje 2025, segundo año de secundaria, Lima Metropolitana, colegios públicos (SICRECE). <a href="https://sicrece.minedu.gob.pe/">sicrece.minedu.gob.pe</a></li></ol></footer>
+</div></section>
 <script>
-// La pregunta de ejemplo: al elegir, se muestra lo mismo que ve el estudiante en la plataforma.
+// La pregunta: al elegir una opción se marcan la correcta y la elegida, y abajo aparece lo mismo que ve el estudiante.
 const D = {"ops": [{"letra": "A", "valor": "Sí, porque 5 ÷ 4 = 1,25 tiene cifras después de la coma", "correcta": false, "que_paso": "Vi que 1,25 tiene cifras después de la coma y pensé que eso lo hacía periódico.", "regla": "Un decimal es periódico solo si una cifra o grupo de cifras se repite sin fin; si la división termina, es exacto.", "pista": "¿En 1,25 hay alguna cifra que se repita sin fin, o la división termina?"}, {"letra": "B", "valor": "No, porque 5 ÷ 4 = 1,25 es exacta", "correcta": true, "que_paso": "", "regla": "", "pista": ""}, {"letra": "C", "valor": "No, porque 4 ÷ 5 = 0,8 es exacta", "correcta": false, "que_paso": "Dividí 4 entre 5 en vez de 5 entre 4.", "regla": "La expresión decimal se obtiene dividiendo numerador entre denominador.", "pista": "¿Cuál de los dos números de 5/4 va dentro de la división?"}, {"letra": "D", "valor": "No, porque es mayor que 1 y no puede ser periódica", "correcta": false, "que_paso": "Creí que una fracción mayor que 1 no puede ser periódica.", "regla": "El tamaño de la fracción no decide si el decimal es exacto o periódico.", "pista": "¿Qué tipo de decimal da 4/3, que también es mayor que 1?"}], "pasos": ["Divido el numerador entre el denominador: 5 ÷ 4.", "5 ÷ 4 = 1,25 y la división termina (residuo 0).", "1,25 tiene un número finito de cifras decimales: es exacta.", "La afirmación de Teo no es correcta."]};
-const fb = document.getElementById('fb');
-document.querySelectorAll('#preg button').forEach((b) => b.addEventListener('click', () => {
-  const o = D.ops[+b.dataset.i];
-  document.querySelectorAll('#preg button').forEach((x) => x.classList.remove('ok', 'mal'));
-  b.classList.add(o.correcta ? 'ok' : 'mal');
-  const t = (s) => s.replace(/[&<>]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
-  fb.innerHTML = o.correcta
-    ? '<h3>¡Correcto!</h3><span class="lab">Cómo se hace</span>' + D.pasos.map((p) => '<p>' + t(p) + '</p>').join('')
-    : '<h3>No es esa.</h3><span class="lab">Lo que creemos que pasó</span><p>' + t(o.que_paso) + '</p><span class="lab">La regla</span><p>' + t(o.regla) + '</p><span class="lab">Una pista para volver a intentar</span><p>' + t(o.pista) + '</p>';
-  fb.classList.add('on');
+const t = (s) => s.replace(/[&<>]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
+document.querySelectorAll('#ops .op').forEach((b) => b.addEventListener('click', () => {
+  const i = +b.dataset.i, o = D.ops[i];
+  document.querySelectorAll('#ops .op').forEach((x, j) => { x.classList.remove('ok', 'mal', 'no'); x.classList.add(D.ops[j].correcta ? 'ok' : (j === i ? 'mal' : 'no')); });
+  document.getElementById('rq').innerHTML = o.correcta ? '<span class="cq">Correcto</span>' + t(D.pasos[D.pasos.length - 1]) : '<span class="cq">No es esa</span>' + t(o.que_paso);
+  document.getElementById('rd').innerHTML = o.correcta
+    ? '<dt>Cómo se hace</dt>' + D.pasos.slice(0, -1).map((p) => '<dd>' + t(p) + '</dd>').join('')
+    : '<dt>La regla</dt><dd>' + t(o.regla) + '</dd><dt>Una pista para volver a intentar</dt><dd>' + t(o.pista) + '</dd>';
+  document.getElementById('resp').hidden = false;
 }));
 </script>
 </body>
